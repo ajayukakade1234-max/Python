@@ -1,0 +1,3 @@
+name=('Ajay')
+print(name)
+
